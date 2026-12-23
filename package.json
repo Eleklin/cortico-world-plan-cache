@@ -1,13 +1,13 @@
 {
   "name": "cortico-world-plan-cache",
-  "version": "0.1.0-beta.2",
-  "author": "Elklin (https://github.com/Elklin)",
+  "version": "0.1.0-beta.3",
+  "author": "Eleklin (https://github.com/Eleklin)",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Elklin/cortico-world-plan-cache.git"
+    "url": "git+https://github.com/Eleklin/cortico-world-plan-cache.git"
   },
-  "homepage": "https://github.com/Elklin/cortico-world-plan-cache#readme",
-  "bugs": {"url": "https://github.com/Elklin/cortico-world-plan-cache/issues"},
+  "homepage": "https://github.com/Eleklin/cortico-world-plan-cache#readme",
+  "bugs": {"url": "https://github.com/Eleklin/cortico-world-plan-cache/issues"},
   "publishConfig": {"access": "public", "registry": "https://registry.npmjs.org/"},
   "type": "module",
   "main": "./index.js",
@@ -16,9 +16,10 @@
   "scripts": { "test": "node panel.test.mjs" },
   "license": "AGPL-3.0-or-later",
   "engines": {"node": ">=22.15"},
-  "files": ["index.js","optimizer.js","panel.js","panel.css","describe.json","README.md","CHANGELOG.md","LICENSE"],
+  "files": ["index.js","optimizer.js","panel.js","panel.css","describe.json","icon.png","README.md","CHANGELOG.md","LICENSE"],
   "cortico": {
     "kind": "world", "api": 6, "displayName": "ChatGPT 套餐缓存优化",
+    "icon": "icon.png",
     "tags": ["diagnostics","experimental","requires-extension"],
     "locales": {
       "zh": {

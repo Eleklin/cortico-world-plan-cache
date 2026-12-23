@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="1024" height="1024">
+  <defs>
+    <linearGradient id="loop" gradientUnits="userSpaceOnUse" x1="6" y1="75" x2="82" y2="9">
+      <stop stop-color="#01877e"/>
+      <stop offset=".55" stop-color="#0cc49b"/>
+      <stop offset="1" stop-color="#55efb1"/>
+    </linearGradient>
+
+    <path id="arrow" d="M7 69 A57 57 0 0 1 98 18 L104 12 Q107 9 108 14 L111 38 Q111.5 41.5 108 41 L87 38 Q82 37 85 34 L89.4 26.6 A45.5 45.5 0 0 0 18.7 68 Q19.3 74 13.5 74.5 Q7.5 75 7 69Z"/>
+  </defs>
+  <g fill="#05766c" transform="translate(0 1.5)">
+    <use href="#arrow"/>
+    <use href="#arrow" transform="rotate(180 64 64)"/>
+  </g>
+  <g fill="url(#loop)">
+    <use href="#arrow"/>
+    <use href="#arrow" transform="rotate(180 64 64)"/>
+  </g><g transform="translate(64 64) scale(0.96) translate(-64 -64)"><g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="6.5">
+<path stroke="#079484" d="M68 44 Q63 36 52 36 C40 36 33 44 33 55 Q33 63 39 69 L36 78 L48 74 Q50 75 53 75 Q68 75 71 62"/>
+<path transform="rotate(180 64 64)" stroke="#11bf93" d="M68 44 Q63 36 52 36 C40 36 33 44 33 55 Q33 63 39 69 L36 78 L48 74 Q50 75 53 75 Q68 75 71 62"/>
+</g></g></svg>
