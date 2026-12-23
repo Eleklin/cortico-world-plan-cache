@@ -1,0 +1,12 @@
+/checks/
+/local/
+/release/
+/node_modules/
+*.tgz
+*.zip
+*.log
+.env*
+.npmrc
+*.stage
+*.bak
+扩展市场简介.md

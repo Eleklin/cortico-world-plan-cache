@@ -1,0 +1,18 @@
+.pc-world{display:grid;gap:14px;line-height:1.55;font:inherit;--pc-line:color-mix(in srgb,currentColor 15%,transparent);--pc-good:light-dark(#087261,#79dfc1)}
+.pc-world .pc-head,.pc-world .pc-option{display:flex;gap:16px;align-items:center;justify-content:space-between}
+.pc-world .pc-status:before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:#d59934;margin-right:8px}
+.pc-world[data-state=active] .pc-status:before{background:#20aa89}
+.pc-world .pc-muted{display:block;font-size:12px;opacity:.74;line-height:1.55}
+.pc-world .pc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(132px,100%),1fr));gap:8px}
+.pc-world .pc-stat{padding:12px;border:1px solid var(--pc-line);border-radius:10px;overflow-wrap:anywhere}
+.pc-world .pc-stat:first-child{background:rgba(30,172,140,.09);border-color:rgba(30,172,140,.35)}
+.pc-world .pc-stat:first-child strong{color:var(--pc-good)}
+.pc-world .pc-value{font-size:21px;font-variant-numeric:tabular-nums}
+.pc-world .pc-button{font:inherit;font-size:13px;color:inherit;white-space:nowrap;padding:6px 12px;border:1px solid var(--pc-line);background:transparent;border-radius:7px;cursor:pointer}
+.pc-world .pc-button:disabled{opacity:.5;cursor:default}
+.pc-world .pc-button:hover:enabled{background:rgba(30,172,140,.1)}
+.pc-world .pc-note,.pc-world .pc-warn{font-size:13px}
+.pc-world .pc-warn:not(:empty){padding:9px 12px;background:rgba(228,161,40,.13);border-left:3px solid #d59934}
+.pc-world .pc-warn:empty{display:none}
+.pc-world .pc-option{border-top:1px solid var(--pc-line);padding-top:12px;cursor:pointer}
+.pc-world .pc-option input{accent-color:#138976;width:19px;height:19px;flex-shrink:0}

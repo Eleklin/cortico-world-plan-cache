@@ -1,0 +1,35 @@
+{
+  "name": "cortico-world-plan-cache",
+  "version": "0.1.0-beta.2",
+  "author": "Elklin (https://github.com/Elklin)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Elklin/cortico-world-plan-cache.git"
+  },
+  "homepage": "https://github.com/Elklin/cortico-world-plan-cache#readme",
+  "bugs": {"url": "https://github.com/Elklin/cortico-world-plan-cache/issues"},
+  "publishConfig": {"access": "public", "registry": "https://registry.npmjs.org/"},
+  "type": "module",
+  "main": "./index.js",
+  "description": "优化 coo 的 ChatGPT 套餐长对话缓存复用，查看输入命中率与未命中 Token 数。沿用已有连接，无需重新登录。",
+  "keywords": ["cortico-world", "cortico", "coopanion", "chatgpt", "prompt-caching"],
+  "scripts": { "test": "node panel.test.mjs" },
+  "license": "AGPL-3.0-or-later",
+  "engines": {"node": ">=22.15"},
+  "files": ["index.js","optimizer.js","panel.js","panel.css","describe.json","README.md","CHANGELOG.md","LICENSE"],
+  "cortico": {
+    "kind": "world", "api": 6, "displayName": "ChatGPT 套餐缓存优化",
+    "tags": ["diagnostics","experimental","requires-extension"],
+    "locales": {
+      "zh": {
+        "displayName": "ChatGPT 套餐缓存优化",
+        "description": "优化 coo 的 ChatGPT 套餐长对话缓存复用，查看输入命中率与未命中 Token 数。沿用已有连接，无需重新登录。"
+      },
+      "en": {
+        "displayName": "ChatGPT Plan Cache",
+        "description": "Improve prompt cache reuse in long conversations with coo. Monitor cached and uncached input tokens using your existing ChatGPT plan connection."
+      }
+    },
+    "webUiClient": "panel.js", "webUiStyle": "panel.css", "describe": "describe.json"
+  }
+}
