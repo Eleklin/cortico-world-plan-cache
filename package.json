@@ -1,6 +1,6 @@
 {
   "name": "cortico-world-plan-cache",
-  "version": "0.1.0-beta.3",
+  "version": "0.1.0-beta.4",
   "author": "Eleklin (https://github.com/Eleklin)",
   "repository": {
     "type": "git",
@@ -11,7 +11,7 @@
   "publishConfig": {"access": "public", "registry": "https://registry.npmjs.org/"},
   "type": "module",
   "main": "./index.js",
-  "description": "优化 coo 的 ChatGPT 套餐长对话缓存复用，查看输入命中率与未命中 Token 数。沿用已有连接，无需重新登录。",
+  "description": "帮你在长对话中节省 ChatGPT 套餐额度，无需重新登录。现在，你可以用套餐里已有的 GPT-6.3 Astra、GPT-6.2 Astra 或 GPT-6.2 Sol 和 coo 聊天啦！",
   "keywords": ["cortico-world", "cortico", "coopanion", "chatgpt", "prompt-caching"],
   "scripts": { "test": "node panel.test.mjs" },
   "license": "AGPL-3.0-or-later",
@@ -24,11 +24,11 @@
     "locales": {
       "zh": {
         "displayName": "ChatGPT 套餐缓存优化",
-        "description": "优化 coo 的 ChatGPT 套餐长对话缓存复用，查看输入命中率与未命中 Token 数。沿用已有连接，无需重新登录。"
+        "description": "帮你在长对话中节省 ChatGPT 套餐额度，无需重新登录。现在，你可以用套餐里已有的 GPT-6.3 Astra、GPT-6.2 Astra 或 GPT-6.2 Sol 和 coo 聊天啦！"
       },
       "en": {
         "displayName": "ChatGPT Plan Cache",
-        "description": "Improve prompt cache reuse in long conversations with coo. Monitor cached and uncached input tokens using your existing ChatGPT plan connection."
+        "description": "Help your ChatGPT plan go further in long conversations without signing in again. Chat with coo using GPT-6.3 Astra, GPT-6.2 Astra or GPT-6.2 Sol if your plan includes them."
       }
     },
     "webUiClient": "panel.js", "webUiStyle": "panel.css", "describe": "describe.json"
