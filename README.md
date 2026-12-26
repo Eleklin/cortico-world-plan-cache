@@ -4,7 +4,7 @@
 
 在长对话里，即使只说一句话，模型也可能再次收到几万 Token 的上下文。这个 World 帮助 coo 在连续请求间复用已缓存的输入，并显示每次有多少输入仍需重新处理。沿用 Coopanion 自带的 ChatGPT 套餐连接，无需新增供应商或重新登录。
 
-> 第三方实验性扩展，未获官方认证。当前验证环境：Windows、Coopanion **0.2.30**、Coo Provider **0.4.0**、World API **6**。应用版本或客户端实现不匹配时跳过优化。API Key、中转站、DeepSeek 和 Gemini 连接不在处理范围内。
+> 第三方实验性扩展，未获官方认证。当前验证环境：Windows、Coopanion **0.2.30 / 0.2.31**、Coo Provider **0.4.0**、World API **6**。应用版本或客户端实现不匹配时跳过优化。API Key、中转站、DeepSeek 和 Gemini 连接不在处理范围内。
 
 ## 如何使用
 
@@ -17,7 +17,7 @@
 
 ## 一次实际使用记录
 
-2026-12-23，在上述 Windows 环境中使用 beta.1 和 GPT-6.3 Astra，主会话从约 9.8 万 Token 增长至 10.2 万 Token：
+2026-12-23，在 Windows 版 Coopanion 0.2.30 中使用 beta.1 和 GPT-6.3 Astra，主会话从约 9.8 万 Token 增长至 10.2 万 Token：
 
 | 范围 | 输入 Token | 缓存命中 Token | 输入命中率 |
 |---|---:|---:|---:|
@@ -43,7 +43,7 @@
 
 ## English
 
-**ChatGPT Plan Cache** is an experimental World for coo. Enable it to reuse your existing ChatGPT plan connection and inspect input cache metrics. No new provider or sign-in is required. Only Coopanion 0.2.30 on Windows with Coo Provider 0.4.0 has been verified. It temporarily wraps internal client methods and skips incompatible builds. Disable the World while idle to restore the original behavior. Cache hits and quota savings are not guaranteed.
+**ChatGPT Plan Cache** is an experimental World for coo. Enable it to reuse your existing ChatGPT plan connection and inspect input cache metrics. No new provider or sign-in is required. Tested on Windows with Coopanion 0.2.30 and 0.2.31 and Coo Provider 0.4.0. It temporarily wraps internal client methods and skips incompatible builds. Disable the World while idle to restore the original behavior. Cache hits and quota savings are not guaranteed.
 
 ## 参考与许可
 

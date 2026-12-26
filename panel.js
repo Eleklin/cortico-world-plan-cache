@@ -3,7 +3,7 @@ function mount(ctx) {
   const t = (cn,en) => zh ? cn : en;
   const text = {
     off:t('请先启用此 World','Enable this World first'),
-    version:t('当前版本未经验证，已跳过优化。支持 Coopanion 0.2.30。','Unsupported build. Only Coopanion 0.2.30 has been tested.'),
+    version:t('当前版本未经验证，已跳过优化。支持 Coopanion 0.2.30 和 0.2.31。','Unsupported build. Tested with Coopanion 0.2.30 and 0.2.31.'),
     provider:t('找不到兼容的官方 Coo 供应商，未修改请求。','Compatible Coo provider unavailable. Requests are unchanged.'),
     conflict:t('套餐客户端已修改或不兼容。为防止重复优化，本扩展未介入。','Client modified or incompatible. This extension is inactive.'),
     active:t('已接管套餐请求','Plan optimization active')

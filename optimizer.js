@@ -8,7 +8,7 @@ const models = new Set(['gpt-6.3-astra','gpt-6.2-astra','gpt-6.2-sol']);
 const hint = '闲聊无需后续操作时，在同一次响应中依次调用 pet_say 和 end_turn。';
 const methods = ['respond','headers','buildResponseBody'];
 const sha = text => createHash('sha256').update(String(text)).digest('hex');
-// Fingerprints of Coo 0.4.0 as loaded by Coopanion 0.2.30 (bundled / tsx).
+// Fingerprints of Coo 0.4.0 as loaded by Coopanion 0.2.30 and 0.2.31 (bundled / tsx).
 const builds = new Map([
   ['2ca340aa783d3d682f3efc8d98b0a6f062ad3ffed127ceefd5735f697a350943',
     ['bundled','bdd346ed2a8053a25d43a1e00b028e83c0c84ec69bea6b11dbef49200e1c5e6a']],
@@ -40,7 +40,7 @@ function updateBody(body, work) {
 }
 
 export function connect(ctx, options, metrics) {
-  if (process.env.COOPANION_VERSION !== '0.2.30') return {state:'version'};
+  if (!['0.2.30','0.2.31'].includes(process.env.COOPANION_VERSION)) return {state:'version'};
   const coo = providerModule('coo');
   const build = builds.get(sha(coo.create));
   if (!build) return {state:'provider'};

@@ -8,7 +8,7 @@ const sandbox=mkdtempSync(join(tmpdir(),'world-install-'));
 const dir=join(sandbox,'extensions');
 process.env.CORTICO_HOME=join(sandbox,'home');
 process.env.CORTICO_EXTENSIONS_DIR=dir;
-process.env.COOPANION_VERSION='0.2.30';
+process.env.COOPANION_VERSION=JSON.parse(readFileSync(resolve('package.json'))).version;
 const {ExtensionManager,loadExtensions}=await import(pathToFileURL(resolve('build/cortico/src/extensions.ts')));
 const set=await loadExtensions(sandbox);
 assert.equal(set.dir,dir);

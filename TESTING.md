@@ -2,7 +2,7 @@
 
 使用 Node.js 22.15 以上版本。先在源码根目录执行 `npm test`（模拟中英文面板），执行 `npm pack --ignore-scripts` 生成待测包。无需安装项目依赖。
 
-集成测试使用 Windows Coopanion 0.2.30 的原版 `resources/app` 和 Coo Provider 0.4.0。下面是 PowerShell 示例，请从源码根目录运行，按实际位置调整应用目录：
+集成测试使用 Windows Coopanion 0.2.30 或 0.2.31 的原版 `resources/app` 和 Coo Provider 0.4.0。下面是 PowerShell 示例，请从源码根目录运行，按实际位置调整应用目录：
 
 ```powershell
 $src = (Get-Location).Path
